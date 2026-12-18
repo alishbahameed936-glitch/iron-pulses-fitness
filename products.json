@@ -1,0 +1,722 @@
+[
+    {
+        "name": "Resistance Bands - Small",
+        "category": "Gym Equipment",
+        "description": "Flexible resistance bands for strength training and workouts.",
+        "price": 1200,
+        "tags": [
+            "fitness",
+            "strength",
+            "exercise",
+            "small"
+        ]
+    },
+    {
+        "name": "Resistance Bands - Medium",
+        "category": "Gym Equipment",
+        "description": "Flexible resistance bands for strength training and workouts.",
+        "price": 1200,
+        "tags": [
+            "fitness",
+            "strength",
+            "exercise",
+            "medium"
+        ]
+    },
+    {
+        "name": "Resistance Bands - Large",
+        "category": "Gym Equipment",
+        "description": "Flexible resistance bands for strength training and workouts.",
+        "price": 1200,
+        "tags": [
+            "fitness",
+            "strength",
+            "exercise",
+            "large"
+        ]
+    },
+    {
+        "name": "Resistance Bands - XL",
+        "category": "Gym Equipment",
+        "description": "Flexible resistance bands for strength training and workouts.",
+        "price": 1200,
+        "tags": [
+            "fitness",
+            "strength",
+            "exercise",
+            "xl"
+        ]
+    },
+    {
+        "name": "Resistance Bands - Premium",
+        "category": "Gym Equipment",
+        "description": "Flexible resistance bands for strength training and workouts.",
+        "price": 1200,
+        "tags": [
+            "fitness",
+            "strength",
+            "exercise",
+            "premium"
+        ]
+    },
+    {
+        "name": "Yoga Mat - Small",
+        "category": "Yoga",
+        "description": "Comfortable non-slip mat for yoga and stretching.",
+        "price": 2500,
+        "tags": [
+            "yoga",
+            "mat",
+            "exercise",
+            "small"
+        ]
+    },
+    {
+        "name": "Yoga Mat - Medium",
+        "category": "Yoga",
+        "description": "Comfortable non-slip mat for yoga and stretching.",
+        "price": 2500,
+        "tags": [
+            "yoga",
+            "mat",
+            "exercise",
+            "medium"
+        ]
+    },
+    {
+        "name": "Yoga Mat - Large",
+        "category": "Yoga",
+        "description": "Comfortable non-slip mat for yoga and stretching.",
+        "price": 2500,
+        "tags": [
+            "yoga",
+            "mat",
+            "exercise",
+            "large"
+        ]
+    },
+    {
+        "name": "Yoga Mat - XL",
+        "category": "Yoga",
+        "description": "Comfortable non-slip mat for yoga and stretching.",
+        "price": 2500,
+        "tags": [
+            "yoga",
+            "mat",
+            "exercise",
+            "xl"
+        ]
+    },
+    {
+        "name": "Yoga Mat - Premium",
+        "category": "Yoga",
+        "description": "Comfortable non-slip mat for yoga and stretching.",
+        "price": 2500,
+        "tags": [
+            "yoga",
+            "mat",
+            "exercise",
+            "premium"
+        ]
+    },
+    {
+        "name": "Gym Gloves - Small",
+        "category": "Accessories",
+        "description": "Comfortable gloves for better grip during weightlifting.",
+        "price": 1500,
+        "tags": [
+            "gloves",
+            "gym",
+            "grip",
+            "small"
+        ]
+    },
+    {
+        "name": "Gym Gloves - Medium",
+        "category": "Accessories",
+        "description": "Comfortable gloves for better grip during weightlifting.",
+        "price": 1500,
+        "tags": [
+            "gloves",
+            "gym",
+            "grip",
+            "medium"
+        ]
+    },
+    {
+        "name": "Gym Gloves - Large",
+        "category": "Accessories",
+        "description": "Comfortable gloves for better grip during weightlifting.",
+        "price": 1500,
+        "tags": [
+            "gloves",
+            "gym",
+            "grip",
+            "large"
+        ]
+    },
+    {
+        "name": "Gym Gloves - XL",
+        "category": "Accessories",
+        "description": "Comfortable gloves for better grip during weightlifting.",
+        "price": 1500,
+        "tags": [
+            "gloves",
+            "gym",
+            "grip",
+            "xl"
+        ]
+    },
+    {
+        "name": "Gym Gloves - Premium",
+        "category": "Accessories",
+        "description": "Comfortable gloves for better grip during weightlifting.",
+        "price": 1500,
+        "tags": [
+            "gloves",
+            "gym",
+            "grip",
+            "premium"
+        ]
+    },
+    {
+        "name": "Protein Shaker - Small",
+        "category": "Accessories",
+        "description": "Portable shaker bottle for mixing protein drinks.",
+        "price": 900,
+        "tags": [
+            "shaker",
+            "bottle",
+            "protein",
+            "small"
+        ]
+    },
+    {
+        "name": "Protein Shaker - Medium",
+        "category": "Accessories",
+        "description": "Portable shaker bottle for mixing protein drinks.",
+        "price": 900,
+        "tags": [
+            "shaker",
+            "bottle",
+            "protein",
+            "medium"
+        ]
+    },
+    {
+        "name": "Protein Shaker - Large",
+        "category": "Accessories",
+        "description": "Portable shaker bottle for mixing protein drinks.",
+        "price": 900,
+        "tags": [
+            "shaker",
+            "bottle",
+            "protein",
+            "large"
+        ]
+    },
+    {
+        "name": "Protein Shaker - XL",
+        "category": "Accessories",
+        "description": "Portable shaker bottle for mixing protein drinks.",
+        "price": 900,
+        "tags": [
+            "shaker",
+            "bottle",
+            "protein",
+            "xl"
+        ]
+    },
+    {
+        "name": "Protein Shaker - Premium",
+        "category": "Accessories",
+        "description": "Portable shaker bottle for mixing protein drinks.",
+        "price": 900,
+        "tags": [
+            "shaker",
+            "bottle",
+            "protein",
+            "premium"
+        ]
+    },
+    {
+        "name": "Knee Support - Small",
+        "category": "Support Gear",
+        "description": "Supportive knee sleeve for gym training and exercise.",
+        "price": 1800,
+        "tags": [
+            "knee",
+            "support",
+            "protection",
+            "small"
+        ]
+    },
+    {
+        "name": "Knee Support - Medium",
+        "category": "Support Gear",
+        "description": "Supportive knee sleeve for gym training and exercise.",
+        "price": 1800,
+        "tags": [
+            "knee",
+            "support",
+            "protection",
+            "medium"
+        ]
+    },
+    {
+        "name": "Knee Support - Large",
+        "category": "Support Gear",
+        "description": "Supportive knee sleeve for gym training and exercise.",
+        "price": 1800,
+        "tags": [
+            "knee",
+            "support",
+            "protection",
+            "large"
+        ]
+    },
+    {
+        "name": "Knee Support - XL",
+        "category": "Support Gear",
+        "description": "Supportive knee sleeve for gym training and exercise.",
+        "price": 1800,
+        "tags": [
+            "knee",
+            "support",
+            "protection",
+            "xl"
+        ]
+    },
+    {
+        "name": "Knee Support - Premium",
+        "category": "Support Gear",
+        "description": "Supportive knee sleeve for gym training and exercise.",
+        "price": 1800,
+        "tags": [
+            "knee",
+            "support",
+            "protection",
+            "premium"
+        ]
+    },
+    {
+        "name": "Gym Bag - Small",
+        "category": "Bags",
+        "description": "Spacious sports bag for carrying gym clothes and accessories.",
+        "price": 3500,
+        "tags": [
+            "bag",
+            "gym",
+            "travel",
+            "small"
+        ]
+    },
+    {
+        "name": "Gym Bag - Medium",
+        "category": "Bags",
+        "description": "Spacious sports bag for carrying gym clothes and accessories.",
+        "price": 3500,
+        "tags": [
+            "bag",
+            "gym",
+            "travel",
+            "medium"
+        ]
+    },
+    {
+        "name": "Gym Bag - Large",
+        "category": "Bags",
+        "description": "Spacious sports bag for carrying gym clothes and accessories.",
+        "price": 3500,
+        "tags": [
+            "bag",
+            "gym",
+            "travel",
+            "large"
+        ]
+    },
+    {
+        "name": "Gym Bag - XL",
+        "category": "Bags",
+        "description": "Spacious sports bag for carrying gym clothes and accessories.",
+        "price": 3500,
+        "tags": [
+            "bag",
+            "gym",
+            "travel",
+            "xl"
+        ]
+    },
+    {
+        "name": "Gym Bag - Premium",
+        "category": "Bags",
+        "description": "Spacious sports bag for carrying gym clothes and accessories.",
+        "price": 3500,
+        "tags": [
+            "bag",
+            "gym",
+            "travel",
+            "premium"
+        ]
+    },
+    {
+        "name": "Dumbbell Set - Small",
+        "category": "Gym Equipment",
+        "description": "Weight training dumbbells for home workouts.",
+        "price": 5000,
+        "tags": [
+            "weights",
+            "strength",
+            "training",
+            "small"
+        ]
+    },
+    {
+        "name": "Dumbbell Set - Medium",
+        "category": "Gym Equipment",
+        "description": "Weight training dumbbells for home workouts.",
+        "price": 5000,
+        "tags": [
+            "weights",
+            "strength",
+            "training",
+            "medium"
+        ]
+    },
+    {
+        "name": "Dumbbell Set - Large",
+        "category": "Gym Equipment",
+        "description": "Weight training dumbbells for home workouts.",
+        "price": 5000,
+        "tags": [
+            "weights",
+            "strength",
+            "training",
+            "large"
+        ]
+    },
+    {
+        "name": "Dumbbell Set - XL",
+        "category": "Gym Equipment",
+        "description": "Weight training dumbbells for home workouts.",
+        "price": 5000,
+        "tags": [
+            "weights",
+            "strength",
+            "training",
+            "xl"
+        ]
+    },
+    {
+        "name": "Dumbbell Set - Premium",
+        "category": "Gym Equipment",
+        "description": "Weight training dumbbells for home workouts.",
+        "price": 5000,
+        "tags": [
+            "weights",
+            "strength",
+            "training",
+            "premium"
+        ]
+    },
+    {
+        "name": "Skipping Rope - Small",
+        "category": "Cardio",
+        "description": "Lightweight skipping rope for cardio and fitness training.",
+        "price": 700,
+        "tags": [
+            "cardio",
+            "rope",
+            "exercise",
+            "small"
+        ]
+    },
+    {
+        "name": "Skipping Rope - Medium",
+        "category": "Cardio",
+        "description": "Lightweight skipping rope for cardio and fitness training.",
+        "price": 700,
+        "tags": [
+            "cardio",
+            "rope",
+            "exercise",
+            "medium"
+        ]
+    },
+    {
+        "name": "Skipping Rope - Large",
+        "category": "Cardio",
+        "description": "Lightweight skipping rope for cardio and fitness training.",
+        "price": 700,
+        "tags": [
+            "cardio",
+            "rope",
+            "exercise",
+            "large"
+        ]
+    },
+    {
+        "name": "Skipping Rope - XL",
+        "category": "Cardio",
+        "description": "Lightweight skipping rope for cardio and fitness training.",
+        "price": 700,
+        "tags": [
+            "cardio",
+            "rope",
+            "exercise",
+            "xl"
+        ]
+    },
+    {
+        "name": "Skipping Rope - Premium",
+        "category": "Cardio",
+        "description": "Lightweight skipping rope for cardio and fitness training.",
+        "price": 700,
+        "tags": [
+            "cardio",
+            "rope",
+            "exercise",
+            "premium"
+        ]
+    },
+    {
+        "name": "Wrist Wraps - Small",
+        "category": "Support Gear",
+        "description": "Wrist support wraps for weightlifting workouts.",
+        "price": 1100,
+        "tags": [
+            "wrist",
+            "support",
+            "lifting",
+            "small"
+        ]
+    },
+    {
+        "name": "Wrist Wraps - Medium",
+        "category": "Support Gear",
+        "description": "Wrist support wraps for weightlifting workouts.",
+        "price": 1100,
+        "tags": [
+            "wrist",
+            "support",
+            "lifting",
+            "medium"
+        ]
+    },
+    {
+        "name": "Wrist Wraps - Large",
+        "category": "Support Gear",
+        "description": "Wrist support wraps for weightlifting workouts.",
+        "price": 1100,
+        "tags": [
+            "wrist",
+            "support",
+            "lifting",
+            "large"
+        ]
+    },
+    {
+        "name": "Wrist Wraps - XL",
+        "category": "Support Gear",
+        "description": "Wrist support wraps for weightlifting workouts.",
+        "price": 1100,
+        "tags": [
+            "wrist",
+            "support",
+            "lifting",
+            "xl"
+        ]
+    },
+    {
+        "name": "Wrist Wraps - Premium",
+        "category": "Support Gear",
+        "description": "Wrist support wraps for weightlifting workouts.",
+        "price": 1100,
+        "tags": [
+            "wrist",
+            "support",
+            "lifting",
+            "premium"
+        ]
+    },
+    {
+        "name": "Sports Water Bottle - Small",
+        "category": "Accessories",
+        "description": "Reusable water bottle for staying hydrated during exercise.",
+        "price": 1000,
+        "tags": [
+            "water",
+            "bottle",
+            "hydration",
+            "small"
+        ]
+    },
+    {
+        "name": "Sports Water Bottle - Medium",
+        "category": "Accessories",
+        "description": "Reusable water bottle for staying hydrated during exercise.",
+        "price": 1000,
+        "tags": [
+            "water",
+            "bottle",
+            "hydration",
+            "medium"
+        ]
+    },
+    {
+        "name": "Sports Water Bottle - Large",
+        "category": "Accessories",
+        "description": "Reusable water bottle for staying hydrated during exercise.",
+        "price": 1000,
+        "tags": [
+            "water",
+            "bottle",
+            "hydration",
+            "large"
+        ]
+    },
+    {
+        "name": "Sports Water Bottle - XL",
+        "category": "Accessories",
+        "description": "Reusable water bottle for staying hydrated during exercise.",
+        "price": 1000,
+        "tags": [
+            "water",
+            "bottle",
+            "hydration",
+            "xl"
+        ]
+    },
+    {
+        "name": "Sports Water Bottle - Premium",
+        "category": "Accessories",
+        "description": "Reusable water bottle for staying hydrated during exercise.",
+        "price": 1000,
+        "tags": [
+            "water",
+            "bottle",
+            "hydration",
+            "premium"
+        ]
+    },
+    {
+        "name": "Foam Roller - Small",
+        "category": "Recovery",
+        "description": "Foam roller for muscle recovery and stretching.",
+        "price": 2200,
+        "tags": [
+            "recovery",
+            "muscle",
+            "massage",
+            "small"
+        ]
+    },
+    {
+        "name": "Foam Roller - Medium",
+        "category": "Recovery",
+        "description": "Foam roller for muscle recovery and stretching.",
+        "price": 2200,
+        "tags": [
+            "recovery",
+            "muscle",
+            "massage",
+            "medium"
+        ]
+    },
+    {
+        "name": "Foam Roller - Large",
+        "category": "Recovery",
+        "description": "Foam roller for muscle recovery and stretching.",
+        "price": 2200,
+        "tags": [
+            "recovery",
+            "muscle",
+            "massage",
+            "large"
+        ]
+    },
+    {
+        "name": "Foam Roller - XL",
+        "category": "Recovery",
+        "description": "Foam roller for muscle recovery and stretching.",
+        "price": 2200,
+        "tags": [
+            "recovery",
+            "muscle",
+            "massage",
+            "xl"
+        ]
+    },
+    {
+        "name": "Foam Roller - Premium",
+        "category": "Recovery",
+        "description": "Foam roller for muscle recovery and stretching.",
+        "price": 2200,
+        "tags": [
+            "recovery",
+            "muscle",
+            "massage",
+            "premium"
+        ]
+    },
+    {
+        "name": "Ankle Support - Small",
+        "category": "Support Gear",
+        "description": "Ankle support sleeve for added stability during exercise.",
+        "price": 1300,
+        "tags": [
+            "ankle",
+            "support",
+            "protection",
+            "small"
+        ]
+    },
+    {
+        "name": "Ankle Support - Medium",
+        "category": "Support Gear",
+        "description": "Ankle support sleeve for added stability during exercise.",
+        "price": 1300,
+        "tags": [
+            "ankle",
+            "support",
+            "protection",
+            "medium"
+        ]
+    },
+    {
+        "name": "Ankle Support - Large",
+        "category": "Support Gear",
+        "description": "Ankle support sleeve for added stability during exercise.",
+        "price": 1300,
+        "tags": [
+            "ankle",
+            "support",
+            "protection",
+            "large"
+        ]
+    },
+    {
+        "name": "Ankle Support - XL",
+        "category": "Support Gear",
+        "description": "Ankle support sleeve for added stability during exercise.",
+        "price": 1300,
+        "tags": [
+            "ankle",
+            "support",
+            "protection",
+            "xl"
+        ]
+    },
+    {
+        "name": "Ankle Support - Premium",
+        "category": "Support Gear",
+        "description": "Ankle support sleeve for added stability during exercise.",
+        "price": 1300,
+        "tags": [
+            "ankle",
+            "support",
+            "protection",
+            "premium"
+        ]
+    }
+]
