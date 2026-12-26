@@ -2,18 +2,17 @@
 
 ## Project Overview
 
-IronPulse Fitness Store is a sample fitness product catalogue and semantic search project built using Python.
+IronPulse Fitness is a Python-based fitness product catalogue and search application. It generates sample fitness products and allows users to search for products using keyword-based and AI-powered meaning-based search.
 
-The project generates 75 sample fitness products and provides a meaning-based search system that helps users find products by describing what they need.
+## Task 1: Product Catalogue Generation
 
-## Features
+- Generates 60 sample fitness products.
+- Stores product information in a JSON file.
+- Includes product names, categories, descriptions, prices and tags.
+- Uses Python to generate sample product data.
 
-### Task 1: Sample Product Catalogue
-- Generates 75 sample fitness products.
-- Stores products in products.json.
-- Displays product names, categories, descriptions, prices and tags.
+## Task 2: Semantic Product Search
 
-### Task 2: Semantic Product Search
 - Uses AI embeddings for meaning-based product search.
 - Uses the Sentence Transformers library.
 - Uses the all-MiniLM-L6-v2 model.
@@ -22,6 +21,20 @@ The project generates 75 sample fitness products and provides a meaning-based se
 - Uses cosine similarity to find relevant products.
 - Displays the top 5 matching products with similarity scores.
 - Provides a simple Streamlit web interface.
+
+## Task 3: Hybrid Search and Caching
+
+- Combines keyword search and semantic search.
+- Matches user search terms with product names, descriptions, categories and tags.
+- Uses AI embeddings to understand the meaning of user queries.
+- Combines keyword and semantic scores to rank products.
+- Uses a weighted ranking formula:
+  - 40% Keyword Score
+  - 60% Semantic Score
+- Displays the top 5 matching products with hybrid scores.
+- Implements in-memory caching to save previous search results.
+- Uses Streamlit caching to reuse the search engine.
+- Displays Cache Hit and Cache Miss messages.
 
 ## Technologies Used
 
@@ -38,7 +51,7 @@ The project generates 75 sample fitness products and provides a meaning-based se
 - generate_products.py - Generates sample fitness products.
 - display_products.py - Displays product information.
 - products.json - Stores the sample product catalogue.
-- search.py - Contains the semantic search engine.
+- search.py - Contains the hybrid search engine.
 - semantic_search.py - Provides a standalone semantic search program.
 - app.py - Runs the Streamlit web application.
 - make_report.py - Report generation script.
@@ -59,7 +72,7 @@ python -m pip install sentence-transformers streamlit numpy
 python generate_products.py
 ```
 
-### Step 3: Run Semantic Search Website
+### Step 3: Run the Search Website
 
 ```bash
 python -m streamlit run app.py
@@ -76,31 +89,52 @@ http://localhost:8501
 Try these example searches:
 
 - something to help my knees
-- bag for the gym
-- something for muscle recovery
+- gym bag
+- water bottle for gym
+- comfortable shoes for exercise
 - equipment for strength training
 
-The system displays the five most similar products with their names, categories, prices and similarity scores.
+The system displays the five matching products with their names, categories, prices, descriptions and hybrid scores.
 
-## Semantic Search Model
+## Hybrid Search and Caching
 
-The project uses the all-MiniLM-L6-v2 model from Sentence Transformers.
+The hybrid search system combines keyword matching and semantic similarity to find relevant fitness products.
 
-Product information and user queries are converted into numerical embeddings. Cosine similarity is used to compare them and return the most relevant products.
+Keyword search identifies matching words in product information, while semantic search understands the meaning of the user's query.
 
-## Testing
+The two scores are combined to calculate a final hybrid score.
 
-The semantic search system was tested using different fitness-related queries.
+The application also uses in-memory caching. When a user repeats the same search, previously calculated results are returned from the cache instead of performing the search calculations again.
 
-The search successfully returned relevant products such as knee support, gym bags and recovery equipment.
+- Cache Miss: A new search is calculated and saved.
+- Cache Hit: Previously saved search results are returned.
+
+The cache remains available while the application is running and resets when the search engine is restarted.
+
+## Task 3 Testing
+
+The hybrid search and caching features were tested using different fitness-related queries.
+
+| Test ID | Test Description | Result |
+|---|---|---|
+| T3-01 | Knee Support Search | PASS |
+| T3-02 | Gym Bag Search | PASS |
+| T3-03 | Water Bottle Search | PASS |
+| T3-04 | Comfortable Shoes Search | PARTIAL |
+| T3-05 | Repeated Search / Cache Hit | PASS |
+
+The caching test confirmed that repeating the same search returned previously saved results.
+
+The comfortable shoes query returned a Yoga Mat as its first result, so further improvement in search relevance is required.
 
 ## Limitations
 
 - The catalogue contains generated sample products only.
 - Search results depend on the quality of product descriptions and embeddings.
-- Similarity scores indicate semantic similarity, not guaranteed correctness.
+- Similarity and hybrid scores do not guarantee correctness.
 - The project does not use real customer or product data.
 - The application requires an internet connection when downloading the model for the first time.
+- In-memory search caching resets when the application restarts.
 
 ## Sample Data
 

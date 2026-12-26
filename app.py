@@ -9,16 +9,18 @@ st.set_page_config(
 )
 
 st.title("💪 IronPulse Fitness")
-st.subheader("Meaning-Based Product Search")
+st.subheader("Hybrid Product Search")
 
 st.write(
-    "Find fitness products by describing what you need."
+    "Find fitness products using keyword and meaning-based search."
 )
+
 
 @st.cache_resource
 def get_engine():
     products = load_products()
     return SemanticSearch(products)
+
 
 query = st.text_input(
     "What are you looking for?",
@@ -27,9 +29,18 @@ query = st.text_input(
 
 if query.strip():
 
+    engine = get_engine()
+
+    cache_key = (query.lower().strip(), 5)
+    cache_used = cache_key in engine.cache
+
     with st.spinner("Searching products..."):
-        engine = get_engine()
         results = engine.search(query, k=5)
+
+    if cache_used:
+        st.info("Cache Hit: Showing previously saved results.")
+    else:
+        st.info("Cache Miss: New search results calculated.")
 
     st.success(f"Found {len(results)} matching products")
 
@@ -43,9 +54,7 @@ if query.strip():
             st.write("**Price:** Rs.", product["price"])
             st.write("**Description:**", product["description"])
 
-            st.write(
-                f"**Similarity Score:** {score:.3f}"
-            )
+            st.write(f"**Hybrid Score:** {score:.3f}")
 
 else:
     st.info("Enter your fitness product requirement to search.")
