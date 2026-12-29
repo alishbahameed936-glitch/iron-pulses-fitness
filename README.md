@@ -55,6 +55,9 @@ IronPulse Fitness is a Python-based fitness product catalogue and search applica
 - semantic_search.py - Provides a standalone semantic search program.
 - app.py - Runs the Streamlit web application.
 - make_report.py - Report generation script.
+- test_queries.json - Contains 20 customer queries and expected relevant products.
+- evaluate_search.py - Runs search relevance tests and calculates scores.
+
 - requirements.txt - Project dependencies.
 - README.md - Project documentation.
 
@@ -142,4 +145,81 @@ All products in this project are generated sample data. They are not real produc
 
 ## Author
 
-IronPulse Fitness Store Project
+Alishba Hameed
+
+
+
+
+
+
+## Task 4: Search Relevance Evaluation
+
+### 1. Overview
+
+A relevance test set was created to evaluate the IronPulse Fitness semantic product search system. A total of 20 realistic customer queries were tested. Each query has two expected relevant products.
+
+The evaluation script runs every query through the hybrid search engine and checks whether the expected products appear in the top 5 results.
+
+### 2. Test Results
+
+| # | Customer Query | Expected | Found | Score |
+|---|---|---:|---:|---:|
+| 1 | Something to help my knees | 2 | 2 | 100% |
+| 2 | I need a bag for the gym | 2 | 2 | 100% |
+| 3 | Bands for strength training | 2 | 2 | 100% |
+| 4 | A comfortable mat for stretching | 2 | 2 | 100% |
+| 5 | Gloves for lifting weights | 2 | 2 | 100% |
+| 6 | Bottle for mixing protein drinks | 2 | 2 | 100% |
+| 7 | Weights for home workouts | 2 | 2 | 100% |
+| 8 | Rope for cardio exercise | 2 | 2 | 100% |
+| 9 | Support for my wrists during lifting | 2 | 2 | 100% |
+| 10 | Bottle to keep me hydrated | 2 | 2 | 100% |
+| 11 | Tool for muscle recovery and massage | 2 | 2 | 100% |
+| 12 | Support for my ankles during exercise | 2 | 2 | 100% |
+| 13 | Equipment for building strength | 2 | 1 | 50% |
+| 14 | Something to carry my gym clothes | 2 | 2 | 100% |
+| 15 | Non slip surface for yoga | 2 | 2 | 100% |
+| 16 | Improve my grip in the gym | 2 | 2 | 100% |
+| 17 | Portable bottle for workout drinks | 2 | 2 | 100% |
+| 18 | Equipment for skipping and cardio | 2 | 2 | 100% |
+| 19 | Muscle stretching and recovery tool | 2 | 2 | 100% |
+| 20 | Protection for knees during gym training | 2 | 2 | 100% |
+
+### 3. Overall Evaluation
+
+| Metric | Result |
+|---|---:|
+| Total Queries | 20 |
+| Expected Products | 40 |
+| Relevant Products Found | 39 |
+| Overall Relevance Score | 97.50% |
+
+**Scoring Formula:**
+
+Relevance Score = (Relevant Products Found / Expected Products) × 100
+
+Overall Score = (39 / 40) × 100 = 97.50%
+
+### 4. Example Results
+
+- "Something to help my knees" returned both expected knee support products (100%).
+- "I need a bag for the gym" returned both expected gym bags (100%).
+- "Equipment for building strength" returned one of two expected products (50%).
+
+### 5. Evaluation Script
+
+The evaluation was performed using `evaluate_search.py`.
+
+To run the evaluation again, use:
+
+```bash
+python evaluate_search.py
+```
+
+The script reads test queries from `test_queries.json`, runs each query through the hybrid search engine, checks the top 5 results, and calculates individual and overall relevance scores.
+
+### 6. Conclusion
+
+The search system achieved an overall relevance score of 97.50% across 20 test queries. It successfully retrieved 39 out of 40 expected relevant products in the top 5 results.
+
+One expected product was not found for the query "Equipment for building strength". This shows that the search system performs well on this test set but still has room for improvement.

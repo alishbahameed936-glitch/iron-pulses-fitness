@@ -1,0 +1,143 @@
+
+[
+  {
+    "query": "Something to help my knees",
+    "expected_products": [
+      "Knee Support - Small",
+      "Knee Support - Medium"
+    ]
+  },
+  {
+    "query": "I need a bag for the gym",
+    "expected_products": [
+      "Gym Bag - Small",
+      "Gym Bag - Medium"
+    ]
+  },
+  {
+    "query": "Bands for strength training",
+    "expected_products": [
+      "Resistance Bands - Small",
+      "Resistance Bands - Medium"
+    ]
+  },
+  {
+    "query": "A comfortable mat for stretching",
+    "expected_products": [
+      "Yoga Mat - Small",
+      "Yoga Mat - Medium"
+    ]
+  },
+  {
+    "query": "Gloves for lifting weights",
+    "expected_products": [
+      "Gym Gloves - Small",
+      "Gym Gloves - Medium"
+    ]
+  },
+  {
+    "query": "Bottle for mixing protein drinks",
+    "expected_products": [
+      "Protein Shaker - Small",
+      "Protein Shaker - Medium"
+    ]
+  },
+  {
+    "query": "Weights for home workouts",
+    "expected_products": [
+      "Dumbbell Set - Small",
+      "Dumbbell Set - Medium"
+    ]
+  },
+  {
+    "query": "Rope for cardio exercise",
+    "expected_products": [
+      "Skipping Rope - Small",
+      "Skipping Rope - Medium"
+    ]
+  },
+  {
+    "query": "Support for my wrists during lifting",
+    "expected_products": [
+      "Wrist Wraps - Small",
+      "Wrist Wraps - Medium"
+    ]
+  },
+  {
+    "query": "Bottle to keep me hydrated",
+    "expected_products": [
+      "Sports Water Bottle - Small",
+      "Sports Water Bottle - Medium"
+    ]
+  },
+  {
+    "query": "Tool for muscle recovery and massage",
+    "expected_products": [
+      "Foam Roller - Small",
+      "Foam Roller - Medium"
+    ]
+  },
+  {
+    "query": "Support for my ankles during exercise",
+    "expected_products": [
+      "Ankle Support - Small",
+      "Ankle Support - Medium"
+    ]
+  },
+  {
+    "query": "Equipment for building strength",
+    "expected_products": [
+      "Resistance Bands - Large",
+      "Dumbbell Set - Large"
+    ]
+  },
+  {
+    "query": "Something to carry my gym clothes",
+    "expected_products": [
+      "Gym Bag - Large",
+      "Gym Bag - XL"
+    ]
+  },
+  {
+    "query": "Non slip surface for yoga",
+    "expected_products": [
+      "Yoga Mat - Large",
+      "Yoga Mat - XL"
+    ]
+  },
+  {
+    "query": "Improve my grip in the gym",
+    "expected_products": [
+      "Gym Gloves - Large",
+      "Gym Gloves - XL"
+    ]
+  },
+  {
+    "query": "Portable bottle for workout drinks",
+    "expected_products": [
+      "Protein Shaker - Large",
+      "Protein Shaker - XL"
+    ]
+  },
+  {
+    "query": "Equipment for skipping and cardio",
+    "expected_products": [
+      "Skipping Rope - Large",
+      "Skipping Rope - XL"
+    ]
+  },
+  {
+    "query": "Muscle stretching and recovery tool",
+    "expected_products": [
+      "Foam Roller - Large",
+      "Foam Roller - XL"
+    ]
+  },
+  {
+    "query": "Protection for knees during gym training",
+    "expected_products": [
+      "Knee Support - Large",
+      "Knee Support - XL"
+    ]
+  }
+]
