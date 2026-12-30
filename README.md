@@ -258,3 +258,18 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+## Final Deployment and Search Limitations
+
+### Live Application
+[Open IronPulse Fitness App](https://iron-pulses-fitness-myq74p9znsoqd9pdfhl4y5.streamlit.app/)
+
+### Deployment Testing
+The application was successfully deployed on Streamlit Community Cloud.
+
+The following searches were tested successfully:
+- something to help my knees
+- protein for muscle building
+- fitness equipment for home workout
+
+### Additional Limitation
+A search for protein for muscle building may return protein shaker bottles instead of protein powder. This shows that search results may not always match the exact user requirement.
