@@ -216,7 +216,13 @@ To run the evaluation again, use:
 ```bash
 python evaluate_search.py
 ```
+## Installation and Setup
 
+1. Install the required packages:
+   pip install -r requirements.txt
+
+2. Run the application:
+   streamlit run app.py
 The script reads test queries from `test_queries.json`, runs each query through the hybrid search engine, checks the top 5 results, and calculates individual and overall relevance scores.
 
 ### 6. Conclusion
