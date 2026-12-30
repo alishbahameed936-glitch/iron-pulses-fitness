@@ -10,6 +10,7 @@ IronPulse Fitness is a Python-based fitness product catalogue and search applica
 - Stores product information in a JSON file.
 - Includes product names, categories, descriptions, prices and tags.
 - Uses Python to generate sample product data.
+ - Generated product data is stored in products.json for searching and displaying products.
 
 ## Task 2: Semantic Product Search
 
