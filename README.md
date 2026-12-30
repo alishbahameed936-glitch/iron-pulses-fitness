@@ -237,3 +237,24 @@ One expected product was not found for the query "Equipment for building strengt
 
 ## Live App
 https://iron-pulses-fitness-myq74p9znsoqd9pdfhl4y5.streamlit.app
+## Installation and Setup
+
+1. Clone the repository:
+```bash
+git clone https://github.com/alishbahameed936-glitch/iron-pulses-fitness.git
+```
+
+2. Open the project folder:
+```bash
+cd iron-pulses-fitness
+```
+
+3. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the application:
+```bash
+streamlit run app.py
+```
