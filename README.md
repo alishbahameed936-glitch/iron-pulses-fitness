@@ -230,3 +230,10 @@ The script reads test queries from `test_queries.json`, runs each query through 
 The search system achieved an overall relevance score of 97.50% across 20 test queries. It successfully retrieved 39 out of 40 expected relevant products in the top 5 results.
 
 One expected product was not found for the query "Equipment for building strength". This shows that the search system performs well on this test set but still has room for improvement.
+## Limitations
+- This application uses generated sample product data.
+- Search results may not always be accurate.
+- This application does not provide medical advice.
+
+## Live App
+https://iron-pulses-fitness-myq74p9znsoqd9pdfhl4y5.streamlit.app
